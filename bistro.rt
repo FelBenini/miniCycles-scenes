@@ -1,0 +1,7 @@
+C  -13.0,0.5,-10 1.0,-0.08,0.235 12.5
+A 0.9 assets/skyboxes/day_sky2.png
+L 0.5 255,255,255 SUN 0.5,0.6,-0.1
+
+pl 1.0,0.375,0.0     0.0,0.0,0.0     207,207,207    100000,100000 0.0 0.6     0,0,0    assets/textures/sand/albedo.jpg      assets/textures/sand/displacement.jpg       assets/textures/sand/roughness.jpg   assets/textures/sand/normal.jpg 40000
+
+obj	bistro_rt2/assets/objs/Bistro_Research_Exterior__lod0_Vespa_3937.obj	1.0	0,0,0	0,0.5,0	255,255,255	0.5528	0.0	0,0,0	bistro_rt2/assets/textures/Vespa_BaseColor.png
